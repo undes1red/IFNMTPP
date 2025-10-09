@@ -1,0 +1,11 @@
+d_input: 32
+d_time: 16
+dropout: 0.1
+n_head: 4
+n_layers: 3
+epsilon: 1.0e-20
+use_norm: false
+sharing_param_layer: false
+
+integration_sample_rate: 50
+survival_loss_during_training: false

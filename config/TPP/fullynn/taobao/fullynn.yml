@@ -1,0 +1,9 @@
+d_history: 32
+d_intensity: 16
+dropout: 0.0
+
+history_module_layers: 1
+mlp_layers: 4
+
+mae_step: 32
+mae_e_step: 4

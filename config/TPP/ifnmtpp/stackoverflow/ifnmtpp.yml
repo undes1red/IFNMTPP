@@ -1,0 +1,10 @@
+d_history: 32
+d_intensity: 32
+epsilon: 1.0e-20
+dropout: 0.0
+history_module_layers: 1
+mlp_layers: 2
+removes_tail: true
+tanh_parameter: 5.0
+sample_rate: 32
+mae_step: 8

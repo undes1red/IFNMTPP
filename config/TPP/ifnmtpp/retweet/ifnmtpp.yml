@@ -1,0 +1,11 @@
+d_history: 32
+d_intensity: 16
+epsilon: 1.0e-20
+dropout: 0.0
+history_module_layers: 1
+mlp_layers: 4
+removes_tail: false
+tanh_parameter: 1.0
+sample_rate: 32
+mae_step: 32
+survival_loss_during_training: true

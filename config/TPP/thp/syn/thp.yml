@@ -1,0 +1,8 @@
+d_hidden: 64
+d_input: 16
+d_qk: 16
+d_rnn: 32
+d_v: 16
+n_head: 4
+n_layers: 3
+history_time_offset: 1.0
