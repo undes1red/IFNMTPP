@@ -33,7 +33,7 @@ uv sync
 
 ### Datasets
 
-The real world datasets (Retweet, Stackoverflow, Taobao, USearthquake) can be downloaded [here](). Once the file is downloaded, please extract the archive into the repository's `data` folder.
+The real world datasets (Retweet, Stackoverflow, Taobao, USearthquake) can be downloaded [here](https://drive.google.com/file/d/19C7X0n5MT0sl25Y9Wae8JlpSD3f-n4V0/view). Once the file is downloaded, please extract the archive into the repository's `data` folder.
 
 The synthetic datasets (hawkes_1, hawkes_2, poisson, self_correct, stationary renewal) can be generated using `synthetic_data_gen/synthetic_data_generator.py`. Please run `gen.sh` if you want to generate all of them.
 
